@@ -2,7 +2,7 @@
 
 All notable changes to LGA Study Visa Explorer. Versions follow [Semantic Versioning](https://semver.org).
 
-## [Unreleased]
+## [0.1.3] — 2026-12-07
 
 ### Changed
 - **New logo:** the app now uses the current LGA Visa logo (white “LGA” wordmark with the gold
