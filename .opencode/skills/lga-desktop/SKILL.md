@@ -22,7 +22,8 @@ src/
   data/          types.ts content.ts catalogue.ts selectors.ts filters.ts format.ts
   store/         session.ts filters.ts catalogue.ts appearance.ts
   animation/     variants.ts useMountAnimation.ts useCountUp.ts useMotionEnabled.ts
-  assets/img/    hero.webp dest-*.webp logo.png uni/*.webp   (copied from reference/img)
+  assets/img/    hero.webp dest-*.webp uni/*.webp (copied from reference/img)
+                 logo.png (256 px, from the brand master app-icon.png at the repo root)
 ```
 
 Route table (`SPEC.md` §6) is registered only in `router.tsx` with `createHashRouter`:

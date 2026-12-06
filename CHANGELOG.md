@@ -2,6 +2,14 @@
 
 All notable changes to LGA Study Visa Explorer. Versions follow [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+
+### Changed
+- **New logo:** the app now uses the current LGA Visa logo (white “LGA” wordmark with the gold
+  accent on navy, as on lgavisa.com) on the welcome screen, in the top bar and as the app icon on
+  Windows, macOS and Linux. The brand master is `app-icon.png` at the repo root; regenerate the
+  installer icons from it with `npx tauri icon app-icon.png`.
+
 ## [0.1.2] — 2026-11-27
 
 ### Fixed
